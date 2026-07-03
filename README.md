@@ -3,25 +3,31 @@
 </h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=650&lines=Ahmed+Thebat+Mazouz;AI+%26+Data+Science+Student;NLP+%7C+Computer+Vision+%7C+Remote+Sensing;Always+learning.+Always+building." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=720&lines=Ahmed+Thebat+Mazouz;AI+%26+Data+Science+Engineering+Student;Remote+Sensing+%7C+NLP+%7C+Scientific+ML+%7C+RL;Building+data-efficient+AI+systems" alt="Typing SVG" />
 </p>
 
 ---
 
 <p align="center">
   <em>
-    AI & Data Science student interested in building useful intelligent systems.
-    <br/>
-    Exploring Arabic AI, NLP, computer vision, and geospatial AI.
+    AI & Data Science engineering student at ENSIA, focused on applied machine learning,
+    remote sensing, NLP systems, scientific ML, and reinforcement learning.
   </em>
 </p>
 
 ---
 
-<h3 align="center">Tech Stack</h3>
+<h3 align="center">Core Stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,js,ts,react,nextjs,nodejs,fastapi,docker,linux,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,ts,react,nextjs,fastapi,docker,linux,git" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Transformers-111827?style=for-the-badge&logo=huggingface&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM_Pipelines-111827?style=for-the-badge&logo=huggingface&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Earth_Engine-111827?style=for-the-badge&logo=googleearth&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-111827?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
 
 ---
@@ -29,11 +35,11 @@
 <h3 align="center">Focus</h3>
 
 <p align="center">
-  <code>Arabic AI</code> ·
-  <code>NLP & LLMs</code> ·
-  <code>Computer Vision</code> ·
   <code>Remote Sensing</code> ·
-  <code>Applied ML</code>
+  <code>NLP Systems</code> ·
+  <code>Scientific ML</code> ·
+  <code>Reinforcement Learning</code> ·
+  <code>Full-Stack AI</code>
 </p>
 
 ---
