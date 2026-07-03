@@ -2,11 +2,11 @@
 
 <h2>Ahmed Thebat Mazouz</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Engineering+Student;Remote+Sensing+%7C+NLP+%7C+Scientific+ML+%7C+RL;Building+data-efficient+AI+systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Engineering+Student;Machine+Learning+%7C+NLP+%7C+Computer+Vision;Building+data-efficient+AI+systems" alt="Typing SVG" />
 
 <br/>
 
-<em>Applied ML · Remote Sensing · NLP Systems · Scientific ML · Reinforcement Learning</em>
+<em>Applied ML · NLP Systems · Computer Vision · Scientific ML · Full-Stack AI</em>
 
 </div>
 
@@ -22,7 +22,6 @@
 
 <img src="https://img.shields.io/badge/Transformers-1f2937?style=for-the-badge&logo=huggingface&logoColor=white" />
 <img src="https://img.shields.io/badge/LLM%20Pipelines-1f2937?style=for-the-badge&logo=huggingface&logoColor=white" />
-<img src="https://img.shields.io/badge/Google%20Earth%20Engine-1f2937?style=for-the-badge&logo=googleearth&logoColor=white" />
 <img src="https://img.shields.io/badge/REST%20APIs-1f2937?style=for-the-badge&logo=fastapi&logoColor=white" />
 
 </div>
@@ -33,7 +32,7 @@
 
 ### Focus
 
-`Remote Sensing` · `NLP Systems` · `Scientific ML` · `Reinforcement Learning` · `Full-Stack AI`
+`Applied Machine Learning` · `NLP Systems` · `Computer Vision` · `Scientific ML` · `Full-Stack AI`
 
 </div>
 
