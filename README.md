@@ -1,52 +1,20 @@
-<div align="center">
+## Ahmed Thebat Mazouz
 
-<h2>Ahmed Thebat Mazouz</h2>
+AI engineer and final-year AI and Data Science student at ENSIA, Algiers.
+I work on learning from little labelled data, Arabic language processing and AI agents that run on the user's device.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=800&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Engineering+Student;Machine+Learning+%7C+NLP+%7C+Computer+Vision;Building+data-efficient+AI+systems" alt="Typing SVG" />
+### Selected work
 
-<br/>
+- **[Crop classification from Europe to Algeria](https://github.com/Thabetahmed/FDA-Swin-Crop-Classification-and-Domain-Adaption)**: Fourier domain adaptation with a Swin Transformer, with only 196 labelled Algerian samples for training and validation. First author, [ASEC 2026 poster](https://sciforum.net/paper/39012).
+- **[Drone delivery with reinforcement learning](https://github.com/YXlh-64/RL-for-Drones-Delivery)**: a PPO policy that delivers parcels under wind, obstacles and a limited battery. Team project.
+- **[Arabic speech recognition and summarization](https://github.com/Thabetahmed/arabic-ASR-Summerization)**: fine-tuned Whisper Large V3 Turbo and Qwen2.5-7B. Team project.
+- **[Diacritization of Algerian Arabic](https://github.com/Algerian-Dialect-Diacritization/Algerian-Dialect-Diacritization)**: restoring vowel marks in dialect text. Research team project.
+- **[RATQ](https://github.com/Itqan-community/RATQ)**: open-source contributions to the Itqan community.
 
-<em>Applied ML · NLP Systems · Computer Vision · Scientific ML · Full-Stack AI</em>
+### Tools
 
-</div>
+Python, PyTorch, Hugging Face, Rust, TypeScript, React, Django, FastAPI, Docker, Linux
 
-<br/>
+### Contact
 
-<div align="center">
-
-### Core Stack
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,cpp,ts,react,nextjs,fastapi,docker,linux,git" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Transformers-1f2937?style=for-the-badge&logo=huggingface&logoColor=white" />
-<img src="https://img.shields.io/badge/LLM%20Pipelines-1f2937?style=for-the-badge&logo=huggingface&logoColor=white" />
-<img src="https://img.shields.io/badge/REST%20APIs-1f2937?style=for-the-badge&logo=fastapi&logoColor=white" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### Focus
-
-`Applied Machine Learning` · `NLP Systems` · `Computer Vision` · `Scientific ML` · `Full-Stack AI`
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### Connect
-
-<a href="https://www.linkedin.com/in/ahmed-thebat-mazouz">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:ahmed.mazouz@ensia.edu.dz">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/ahmed-thebat-mazouz) · [ahmed.mazouz@ensia.edu.dz](mailto:ahmed.mazouz@ensia.edu.dz)
